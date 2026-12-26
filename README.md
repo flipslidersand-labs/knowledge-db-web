@@ -4,6 +4,16 @@ Release type: `site`
 
 Next.js + Tailwind CSS で構築された Knowledge DB の検索フロントエンド。
 
+## Status / 現状
+
+- Updated: 2026-12-26
+- Stage: The search page for papers and articles is built and published on GitHub Pages. The page code last changed on 2026-10-03; since then only dependencies, CI and docs have been updated.
+- Next: Merge PR #18 (Node 20 to 22 in tests) and PR #17 (add a CHANGELOG). Nothing is planned after that.
+
+- 更新日: 2026-12-26
+- 段階: 論文と記事を検索する画面ができていて、GitHub Pages に公開している。画面のコードの変更は 2026-10-03 が最後で、その後は依存、CI、文書の更新だけ。
+- 次にやること: テストで使う Node を 20 から 22 に上げる PR #18 と、CHANGELOG を足す PR #17 を取り込む。その先の決まった予定はない。
+
 ## 機能
 
 - 🔍 **Full Text Search** - PostgreSQL の Full Text Search で高速検索
