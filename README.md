@@ -4,6 +4,17 @@ Release type: `site`
 
 Next.js + Tailwind CSS で構築された Knowledge DB の検索フロントエンド。
 
+## Status / 現状
+
+- Updated / 更新日: 2026-12-27
+- Stage / 段階: Built; last GitHub Pages deploy run succeeded on 2026-11-23, no merges since / 作成済み。GitHub Pages への配信の実行は 2026-11-23 に成功し、その後のマージは無い
+- Next / 次にやること: Review the three open pull requests (#17, #18, #19) / open の PR 3 本(#17・#18・#19)を確かめる
+
+## Analysis / 分析
+
+- [Analysis](docs/analysis.md) (Japanese): guidelines for changes, assessment, and improvements / 改修の指針・観点別の評価・改善点
+- [Metrics](docs/metrics.csv): weekly commits, pull requests, and issues / 週ごとのコミット・PR・Issue など
+
 ## 機能
 
 - 🔍 **Full Text Search** - PostgreSQL の Full Text Search で高速検索
